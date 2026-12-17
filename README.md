@@ -10,6 +10,7 @@ npm run dev        # desenvolvimento
 npm run build      # tipos + produção + HTML pré-renderizado em dist/
 npm run preview    # http://localhost:4173
 npm test           # testes de ponta a ponta (com o preview ativo e o Chrome instalado)
+npm run deploy     # constrói e publica em https://anun3s.github.io/sospiro-vibrato/
 ```
 
 Parâmetros de teste no endereço: `?q=0|1|2` fixa o nível gráfico, `?nogl` força a versão sem WebGL.
@@ -46,5 +47,5 @@ Um só canvas atravessa a página inteira. O HTML é pré-renderizado e legível
 - A profundidade lateral do frasco é interpretação: só havia fotos frontais.
 - Não foi encontrada lista oficial de ingredientes (INCI); o site diz isso e não reproduz listas de terceiros.
 - Duração e projeção são relatos de terceiros, não medições.
-- `og:image` usa caminho relativo. Ao publicar, trocar por endereço absoluto em `index.html`.
+- `canonical`, `og:url` e `og:image` apontam para o GitHub Pages. Se o endereço mudar, atualizar `index.html`.
 - Testado só no Chrome (Windows, AMD integrada), com telemóvel e tablet emulados. Safari, Firefox e aparelhos reais por testar.
